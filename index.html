@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Profil Anggota DEPTICS 2026–2027</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    </head>
+    <body>
+        <header class="brand">
+            <img src="logo-unipma.png" alt="Logo UNIPMA">
+            <div>
+                <span>HIMPUNAN MAHASISWA</span>
+                <h1>TEKNIK INFORMATIKA</h1>
+                <p>DEPTICS · PERIODE 2026–2027</p>
+            </div>
+            <img src="logo-deptics.png" alt="Logo DEPTICS">
+        </header>
+        <main id="app"></main>
+        <footer>Universitas PGRI Madiun · Fakultas Teknik · Program Studi Teknik Informatika</footer>
+        <script>
+            const members = [{
+                "id": 1,
+                "name": "Riziki Ramadhan Irianda Purnomo.",
+                "nim": "2405101050",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Ketua"
+            }, {
+                "id": 2,
+                "name": "Jonathan Alfa Grace Julianto",
+                "nim": "2405101001",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Wakil Ketua"
+            }, {
+                "id": 3,
+                "name": "Alfina Dwi Rofiin",
+                "nim": "2405101058",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Sekretaris 1"
+            }, {
+                "id": 4,
+                "name": "Agista Diva Renata",
+                "nim": "2505101052",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Sekretaris 2"
+            }, {
+                "id": 5,
+                "name": "Putri Ramadhani Pasyawati.",
+                "nim": "2405101054",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Bendahara 1"
+            }, {
+                "id": 6,
+                "name": "Azizah Putri Hananda",
+                "nim": "2505101028",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Bendahara 2"
+            }, {
+                "id": 7,
+                "name": "Najib Abiyyu Rasyid",
+                "nim": "2305101042",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Ketua Divisi Eko-bisnis"
+            }, {
+                "id": 8,
+                "name": "Amelia Prasytianingsih",
+                "nim": "2405101053",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Anggota Divisi Eko-Bisnis"
+            }, {
+                "id": 9,
+                "name": "Adewidya Rafi Nandana",
+                "nim": "2405101057",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Anggota Divisi Eko-Bisnis"
+            }, {
+                "id": 10,
+                "name": "Marchellin Piscesia Wiranata",
+                "nim": "2505101050",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Anggota Divisi Eko-Bisnis"
+            }, {
+                "id": 11,
+                "name": "Bayu Aji Pamungkas",
+                "nim": "2505101058",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Anggota Divisi Eko-Bisnis"
+            }, {
+                "id": 12,
+                "name": "Ikrima Zulfa Fahira",
+                "nim": "2405101088",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Ketua Divisi Humas"
+            }, {
+                "id": 13,
+                "name": "Wiguni Lintang Biandari",
+                "nim": "2505101020",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Anggota Divisi Humas"
+            }, {
+                "id": 14,
+                "name": "Muhammad Badiul Mufid Al Khudori",
+                "nim": "2405101056",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Anggota Divisi Humas"
+            }, {
+                "id": 15,
+                "name": "Gracsia Andhika",
+                "nim": "2305101137",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Ketua Divisi Kemahasiswaan"
+            }, {
+                "id": 16,
+                "name": "Arrudya Devandra",
+                "nim": "2305101007",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Anggota Divisi Kemahasiswaan"
+            }, {
+                "id": 17,
+                "name": "Maulana Wahyu Ardana",
+                "nim": "2505101030",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Anggota Divisi Kemahasiswaan"
+            }, {
+                "id": 18,
+                "name": "Matilde Juana Madeira",
+                "nim": "2505101074",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Anggota Divisi Kemahasiswaan"
+            }, {
+                "id": 19,
+                "name": "Firza Muhammad Ilham",
+                "nim": "2405101021",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Ketua Divisi Multimedia"
+            }, {
+                "id": 20,
+                "name": "Rino Eko Saputro",
+                "nim": "2405101020",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Anggota Divisi Multimedia"
+            }, {
+                "id": 21,
+                "name": "Anadiva Heydine Fasyeikh",
+                "nim": "2505101032",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Anggota Divisi Multimedia"
+            }, {
+                "id": 22,
+                "name": "Prananda Aditya Mukhwidiyadana",
+                "nim": "2405101018",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Anggota Divisi Multimedia"
+            }, {
+                "id": 23,
+                "name": "Alfitto Wahyu Pamungkas",
+                "nim": "2405101068",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Anggota Divisi Multimedia"
+            }, {
+                "id": 24,
+                "name": "Syahriel Fatih Rozy Prima Rendra",
+                "nim": "2405101049",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Ketua Divisi Website"
+            }, {
+                "id": 25,
+                "name": "Muhammad Razzan Rianda Putra",
+                "nim": "2405101011",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Anggota Divisi Website"
+            }, {
+                "id": 26,
+                "name": "Sandika Ramadhan Arifin",
+                "nim": "2405101016",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Anggota Divisi Website"
+            }, {
+                "id": 27,
+                "name": "Nadheski Satya Vizinka Brivian",
+                "nim": "2305101048",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Ketua Divisi Olahraga"
+            }, {
+                "id": 28,
+                "name": "Ramadhan Surya Unggul Pamungkas",
+                "nim": "2305101045",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Anggota Divisi Olahraga"
+            }, {
+                "id": 29,
+                "name": "Junico Agnesia Perdana Kusuma",
+                "nim": "2405101070",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Anggota Divisi Olahraga"
+            }, {
+                "id": 30,
+                "name": "Rheznandya Kimi Mumtazio",
+                "nim": "2405101019",
+                "prodi": "Teknik Informatika",
+                "faculty": "Teknik",
+                "role": "Anggota Divisi Olahraga"
+            }];
+            const app = document.getElementById('app')
+              , params = new URLSearchParams(location.search)
+              , memberId = Number(params.get('id'))
+              , current = members.find(m => m.id === memberId);
+            function initials(name) {
+                return name.split(/\s+/).slice(0, 2).map(s => s[0]).join('').toUpperCase();
+            }
+            function profile(m) {
+                app.innerHTML = `<a class="back" href="./">← Daftar Pengurus</a><section class="profile"><div class="avatar">${initials(m.name)}</div><div class="tag">PROFIL ANGGOTA · DEPTICS</div><h2>${m.name}</h2><p class="role">${m.role}</p><div class="details"><div><label>NIM</label><strong>${m.nim}</strong></div><div><label>Program Studi</label><strong>${m.prodi}</strong></div><div><label>Fakultas</label><strong>${m.faculty}</strong></div><div><label>Periode</label><strong>2026–2027</strong></div></div><div class="profile-logos"><img src="logo-unipma.png" alt="UNIPMA"><img src="logo-deptics.png" alt="DEPTICS"></div></section>`;
+            }
+            function directory() {
+                app.innerHTML = `<div class="intro"><div class="tag">DIGITAL MEMBER DIRECTORY</div><h2>Daftar Pengurus</h2><p>Periode 2026–2027 · Scan QR untuk membuka profil anggota.</p></div><input id="search" class="search" placeholder="Cari nama, NIM, atau jabatan..."><div id="cards" class="cards"></div>`;
+                const cards = document.getElementById('cards');
+                function render(filter='') {
+                    cards.innerHTML = '';
+                    members.filter(m => (m.name + ' ' + m.nim + ' ' + m.role).toLowerCase().includes(filter.toLowerCase())).forEach(m => {
+                        const url = new URL(location.href);
+                        url.search = '';
+                        url.hash = '';
+                        url.searchParams.set('id', m.id);
+                        const card = document.createElement('article');
+                        card.className = 'member';
+                        card.innerHTML = `<div class="avatar small">${initials(m.name)}</div><div class="memberinfo"><h3>${m.name}</h3><p>${m.role}</p><small>${m.nim}</small><a class="view" href="${url.href}">Buka Profil ↗</a></div><div class="qrwrap"><div class="qr"></div><button class="download">Unduh QR</button></div>`;
+                        cards.appendChild(card);
+                        new QRCode(card.querySelector('.qr'),{
+                            text: url.href,
+                            width: 100,
+                            height: 100,
+                            correctLevel: QRCode.CorrectLevel.H
+                        });
+                        card.querySelector('.download').addEventListener('click', () => {
+                            const canvas = card.querySelector('canvas')
+                              , img = card.querySelector('img')
+                              , src = canvas ? canvas.toDataURL('image/png') : img.src;
+                            const a = document.createElement('a');
+                            a.href = src;
+                            a.download = 'QR-' + m.id + '-' + m.nim + '.png';
+                            a.click();
+                        }
+                        );
+                    }
+                    );
+                }
+                render();
+                document.getElementById('search').addEventListener('input', e => render(e.target.value));
+            }
+            if (current)
+                profile(current);
+            else
+                directory();
+        </script>
+    </body>
+</html>
